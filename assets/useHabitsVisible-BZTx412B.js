@@ -1,0 +1,1 @@
+import{i as e,t}from"./settingsStore-BLL8xj-n.js";import{w as n}from"./quickNotes-MHZjAtc9.js";function r(){let r=t(e=>e.showHabits),i=t(e=>e.showClients),a=e(n,e=>(e.extras.habits?.length??0)>0);return r??(!i||a)}export{r as t};

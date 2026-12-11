@@ -1,0 +1,1 @@
+import{m as e}from"./dateFormat-DlyDK-sQ.js";function t(t,n){let r=e(t,n?.in).getDay();return r===0?7:r}export{t};
