@@ -1,0 +1,11 @@
+{
+    "version":  "1.30.0",
+    "notes":  "Kestrel",
+    "pub_date":  "2026-12-19T14:06:12Z",
+    "platforms":  {
+                      "windows-x86_64":  {
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbkpqdlBnUks3bU16azNodERUZlhYdXFKbnlJSlZQTkJBa2IrVWluLytmYzF0SnAzT1plTnNNWGdmcGpYUm16dTNCRkRRcHVzUmxXSEE2a0c0bGpXMWlXKzIwcXErMkFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Njg5MTcxCWZpbGU6VmFuZVBhdGhfMS4zMC4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjMwLjAKdUdIRkJGdlArcHQwVW9iK2Z0em5meGt6VTM2SWgrdXM1a3hxd3dGUmNoeEhhcSt0R2QrRWV6UDI1OW1ML3FtL0lHYjNxb1RJUzl2endQYzFoMGp1Q0E9PQo=",
+                                             "url":  "https://app.vanepath.com/download/VanePath_1.30.0_x64-setup.exe"
+                                         }
+                  }
+}
