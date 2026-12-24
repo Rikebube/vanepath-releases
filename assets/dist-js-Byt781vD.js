@@ -1,0 +1,1 @@
+export{Kn as check}from"./App-DOjFfy7J.js";

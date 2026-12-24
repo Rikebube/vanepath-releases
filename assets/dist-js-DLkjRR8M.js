@@ -1,0 +1,1 @@
+export{Kn as check}from"./App-D2aDmX10.js";
