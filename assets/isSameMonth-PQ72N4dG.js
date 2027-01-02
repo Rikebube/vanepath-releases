@@ -1,0 +1,1 @@
+import{l as e}from"./format-Dw_e-Jg5.js";function t(t,n,r){let[i,a]=e(r?.in,t,n);return i.getFullYear()===a.getFullYear()&&i.getMonth()===a.getMonth()}export{t};

@@ -1,0 +1,1 @@
+function e(e,t){return e.split(/\s+/).map(e=>e.match(/[\p{L}\p{N}]/u)?.[0]??``).filter(Boolean).slice(0,2).map(e=>e.toLocaleUpperCase(t)).join(``)}export{e as t};

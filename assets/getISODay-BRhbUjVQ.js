@@ -1,0 +1,1 @@
+import{s as e}from"./format-Dw_e-Jg5.js";function t(t,n){let r=e(t,n?.in).getDay();return r===0?7:r}export{t};

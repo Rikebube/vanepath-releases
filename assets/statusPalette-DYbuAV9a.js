@@ -1,0 +1,1 @@
+var e={done:`#12b886`,soon:`#f59f00`,late:`#e5484d`,gentle:`#f76707`,idle:`#868e96`};export{e as t};

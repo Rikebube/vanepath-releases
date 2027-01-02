@@ -1,0 +1,1 @@
+import{s as e,u as t}from"./format-Dw_e-Jg5.js";function n(n,r){let i=e(n,r?.in),a=i.getFullYear(),o=i.getMonth(),s=t(i,0);return s.setFullYear(a,o+1,0),s.setHours(0,0,0,0),s.getDate()}export{n as t};
